@@ -1,5 +1,5 @@
 from PIL import Image
-from neuron import Neuron, Layer, Network, loss, xavier_init, save_weights
+from neuron import Neuron, Layer, Network, loss, xavier_init
 import numpy as np
 
 
@@ -40,7 +40,7 @@ for epoch in range(100):
 
     print(epoch, total_error / len(training_data))
 
-save_weights(network, "cat_weights.json")
+Network.save(network, "cat_weights.json")
 
 chars = " .:-=+*#%@"
 
